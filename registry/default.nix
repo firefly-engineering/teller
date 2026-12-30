@@ -72,7 +72,7 @@ in
   # JavaScript/TypeScript toolchain
   # ==========================================================================
   nodejs = single pkgs.nodejs;
-  typescript = single pkgs.nodePackages.typescript;
+  typescript = single pkgs.typescript;
   biome = single pkgs.biome; # Fast linter and formatter for JS/TS/JSON
 
   # ==========================================================================

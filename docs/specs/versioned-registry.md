@@ -657,10 +657,8 @@ See appendix for a complete example registry flake implementation.
       # TypeScript
       # =====================================================================
       typescript = {
-        versions = {
-          "5" = final.nodePackages.typescript;
-        };
-        default = "5";
+        versions."latest" = final.typescript;
+        default = "latest";
       };
 
       # =====================================================================
